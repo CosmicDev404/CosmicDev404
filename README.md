@@ -48,7 +48,7 @@ I believe technology should not only work, but also *improve how humans think, l
 
 <p align=center>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CosmicDev404&theme=tokyo-night&hide_border=true" width=80%>
+<!--><img src="https://github-readme-activity-graph.vercel.app/graph?username=CosmicDev404&theme=tokyo-night&hide_border=true" width=80%> -->
 
 </p>
 
