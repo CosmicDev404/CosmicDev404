@@ -1,4 +1,4 @@
-# 🚀 Hi, I'm Agi 👋
+# 🚀 Hi, I'm Agi
 
  ## 🔭 Who am I?
  
@@ -18,10 +18,10 @@ I believe technology should not only work, but also *improve how humans think, l
 
 ## 🧠 About Me
 
-- 🧩 Problem solver driven by curiosity
-- 🔬 Science and rational thinking enthusiast
-- 🎨 Interested in the intersection of technology, design, and philosophy
-- 🌍 Aspiring to create real-world impact through education and innovation
+-  Problem solver driven by curiosity
+-  Science and rational thinking enthusiast
+-  Interested in the intersection of technology, design, and philosophy
+-  Aspiring to create real-world impact through education and innovation
 
 ## 📈 Metrics
 
@@ -46,24 +46,16 @@ I believe technology should not only work, but also *improve how humans think, l
 
 ---
 
-<p align=center>
-
-<!--><img src="https://github-readme-activity-graph.vercel.app/graph?username=CosmicDev404&theme=tokyo-night&hide_border=true" width=80%> -->
-
-</p>
-
----
-
 ## 🛠 Interests
 
 
-<h3> 🤖 Arduino, MCUs & Embedded Systems  </h3> <h3> 💻 Games, simulations & interactive systems  </h3> <h3> ⚛️ Computer technology, physics & science  </h3> </div>
+<h3> Arduino, MCUs & Embedded Systems  </h3> <h3>  Games, simulations & interactive systems  </h3> <h3>  Computer technology, physics & science  </h3> </div>
 
-🫧 Design theory & aesthetics ·
-✒️ Art, literature & poetry ·
-☄️ Cosmos, inventions & discoveries ·
-🪷 History, geopolitics, culture & anthropology ·
-♟ Chess & 🏀 Basketball
+ Design theory & aesthetics ·
+ Art, literature & poetry ·
+ Cosmos, inventions & discoveries ·
+ History, geopolitics, culture & anthropology ·
+ Chess &  Basketball
 </p>
 
 
@@ -82,16 +74,6 @@ I believe technology should not only work, but also *improve how humans think, l
 <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" width=20%> <hr>
 
 <h3>
- <img src="https://raw.githubusercontent.com/CosmicDev404/Space-Explorers/refs/heads/main/CAPSULE.png" width=12% align=right>
-  <a href="https://github.com/cosmicdev404/Space-Explorers"> 
-    🛰️ Space Explorers:
-  </a>
-</h3>
-
-<ul><li>A pygame based simulator that employs basic physical concepts of real world aerospace engineering.</li><li>An interactive space simulator with modern graphics.</li></ul>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" width=20%> <hr>
-
-<h3>
  <img src="https://raw.githubusercontent.com/CosmicDev404/rgb_color_reader/refs/heads/main/Assets/dig_schem.png" width=22% align=right>
   <a href="https://github.com/cosmicdev404/rgb_color_reader">
     🌈 RGB Color Reader:
@@ -100,6 +82,15 @@ I believe technology should not only work, but also *improve how humans think, l
 
 <ul><li>A low cost color detector made using everyday discrete electronic components. </li><li>Fully shipped project with PCB designs and Schematics along with the Firmware.</li></ul>
 <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" width=20%> <hr>
+
+<h3>
+   <a href="https://github.com/cosmicdev404/v3_kinetic">
+    🛞 V3 Kinetic:
+  </a>
+</h3>
+
+<ul><li>A simple minimalist RC trike.</li><li>Simple WebSocket based architecture and FPV integration.</li></ul>
+<img src="https://img.shields.io/badge/NodeMCU-ESP8266-333333?logo=espressif&logoColor=white" width=40%> <hr>
 
 ## 🌱 Currently Learning
 
@@ -112,13 +103,9 @@ I believe technology should not only work, but also *improve how humans think, l
 ## 📫 Connect With Me
 
 **Nicknames:** Agi · CosmicDev · Bibliophile  
-**Pronouns:** He/Him  
+**Pronouns:** He/Him    
 
-📷 Instagram:  
-- @bibliophile_agi  
-- @cosmicdev404  
-
-📧 Email: agrim.sharma0007@gmail.com
+Email: agrim.sharma0007@gmail.com
 
 ---
 
