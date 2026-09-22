@@ -90,7 +90,7 @@ I believe technology should not only work, but also *improve how humans think, l
 </h3>
 
 <ul><li>A simple minimalist RC trike.</li><li>Simple WebSocket based architecture and FPV integration.</li></ul>
-<img src="https://img.shields.io/badge/NodeMCU-ESP8266-333333?logo=espressif&logoColor=white" width=40%> <hr>
+<img src="https://img.shields.io/badge/NodeMCU-ESP8266-333333?logo=espressif&logoColor=white" width=30%> <hr>
 
 ## 🌱 Currently Learning
 
