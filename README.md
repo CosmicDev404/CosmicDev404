@@ -74,7 +74,7 @@ I believe technology should not only work, but also *improve how humans think, l
 <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" width=20%> <hr>
 
 <h3>
- <img src="https://raw.githubusercontent.com/CosmicDev404/rgb_color_reader/refs/heads/main/Assets/dig_schem.png" width=22% align=right>
+ <img src="https://github.com/CosmicDev404/rgb_color_reader/blob/76cf90df95cc2b63a6b1b1a91d7266deeffd3708/Media/RGBCR.png" width=22% align=right>
   <a href="https://github.com/cosmicdev404/rgb_color_reader">
     🌈 RGB Color Reader:
   </a>
